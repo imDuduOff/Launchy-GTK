@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["interval_ms", "grace_period_ms", "moderate_cpu_percent", "critical_cpu_percent", "moderate_memory_bytes", "critical_memory_bytes", "stop_on_moderate", "stop_on_critical"],
+  "properties": {
+    "interval_ms": {"type": "integer", "minimum": 100},
+    "grace_period_ms": {"type": "integer", "minimum": 100},
+    "moderate_cpu_percent": {"type": "number", "exclusiveMinimum": 0},
+    "critical_cpu_percent": {"type": "number"},
+    "moderate_memory_bytes": {"type": "integer", "minimum": 0},
+    "critical_memory_bytes": {"type": "integer", "minimum": 1},
+    "stop_on_moderate": {"type": "boolean"},
+    "stop_on_critical": {"type": "boolean"}
+  }
+}

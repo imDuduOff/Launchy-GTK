@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explorez le catalogue Launchy et téléchargez un jeu avec son identifiant.">
+  <meta name="theme-color" content="#090d16">
+  <meta property="og:title" content="Catalogue de jeux">
+  <meta property="og:description" content="Explorez le catalogue Launchy et téléchargez un jeu avec son identifiant.">
+  <meta property="og:image" content="../assets/images/og-cover.svg">
+  <title>Catalogue de jeux · Launchy</title>
+  <link rel="icon" href="../assets/icons/brand/logo.svg" type="image/svg+xml">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head><body data-base="../">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<nav class="navbar" aria-label="Navigation principale">
+  <a class="brand" href="../index.html"><img src="../assets/icons/brand/logo.svg" alt="" width="34" height="34">Launchy</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><img src="../assets/icons/navigation/menu.svg" alt=""></button>
+  <div class="nav-links" id="nav-links">
+    <a href="../index.html">Accueil</a>
+    <a href="../pages/games.html" aria-current="page">Jeux</a>
+    <a href="../pages/architecture.html">Architecture</a>
+    <a href="../pages/gamecheck.html">GameCheck</a>
+  </div>
+  <div class="nav-actions"><a class="button button-primary button-small" href="../pages/download.html">Obtenir Launchy</a></div>
+</nav>
+<main id="main" class="container">
+  <section class="page-hero"><div class="breadcrumbs"><a href="../index.html">Accueil</a><span>/</span><span>Jeux</span></div><span class="eyebrow">Catalogue Launchy</span><h1>Trouvez votre prochain jeu.</h1><p>Des fiches simples, des identifiants clairs et un téléchargement direct depuis <span class="mono">games.launchy.vynora.fr/game/:id</span>.</p></section>
+  <section class="section" aria-label="Catalogue">
+    <div class="filter-bar" aria-label="Filtrer les jeux"><button class="filter-button" type="button" data-filter="all" aria-pressed="true">Tous</button><button class="filter-button" type="button" data-filter="adventure" aria-pressed="false">Aventure</button><button class="filter-button" type="button" data-filter="racing" aria-pressed="false">Course</button><button class="filter-button" type="button" data-filter="creative" aria-pressed="false">Créatif</button></div>
+    <div class="game-grid" data-game-grid></div>
+    <noscript><p>Activez JavaScript pour afficher le catalogue interactif.</p></noscript>
+  </section>
+  <section class="section"><div class="callout reveal"><h2>Un identifiant, une URL.</h2><p>Launchy valide l’identifiant avant de construire l’URL et écrit le téléchargement dans un fichier temporaire avant de le renommer.</p><pre class="code-block"><code>https://games.launchy.vynora.fr/game/aurora-quest</code></pre></div></section>
+</main><footer class="footer container">
+  <a class="brand" href="../index.html"><img src="../assets/icons/brand/logo.svg" alt="" width="28" height="28">Launchy</a>
+  <span>© <span data-year></span> Launchy · Rust + GTK</span>
+  <div class="footer-links"><a href="https://github.com/imDuduOff/Launchy-GTK">GitHub</a><a href="../pages/architecture.html">Documentation</a><a href="mailto:hello@launchy.vynora.fr">Contact</a></div>
+</footer>
+<script src="../assets/js/data.js" defer></script>
+<script src="../assets/js/components.js" defer></script>
+<script src="../assets/js/parallax.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

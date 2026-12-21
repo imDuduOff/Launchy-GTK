@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Commandes d’installation et de build Launchy pour Arch Linux, Windows et macOS.">
+  <meta name="theme-color" content="#090d16">
+  <meta property="og:title" content="Installer Launchy">
+  <meta property="og:description" content="Commandes d’installation et de build Launchy pour Arch Linux, Windows et macOS.">
+  <meta property="og:image" content="../assets/images/og-cover.svg">
+  <title>Installer Launchy · Launchy</title>
+  <link rel="icon" href="../assets/icons/brand/logo.svg" type="image/svg+xml">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head><body data-base="../">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<nav class="navbar" aria-label="Navigation principale">
+  <a class="brand" href="../index.html"><img src="../assets/icons/brand/logo.svg" alt="" width="34" height="34">Launchy</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><img src="../assets/icons/navigation/menu.svg" alt=""></button>
+  <div class="nav-links" id="nav-links">
+    <a href="../index.html">Accueil</a>
+    <a href="../pages/games.html">Jeux</a>
+    <a href="../pages/architecture.html">Architecture</a>
+    <a href="../pages/gamecheck.html">GameCheck</a>
+  </div>
+  <div class="nav-actions"><a class="button button-primary button-small" href="../pages/download.html">Obtenir Launchy</a></div>
+</nav>
+<main id="main" class="container">
+  <section class="page-hero"><div class="breadcrumbs"><a href="../index.html">Accueil</a><span>/</span><span>Téléchargement</span></div><span class="eyebrow">Installer Launchy</span><h1>À vous de jouer.</h1><p>Installez Rust et GTK4, clonez le dépôt puis compilez les binaires. Les commandes ci-dessous sont aussi disponibles dans la documentation du dépôt.</p></section>
+  <section class="section download-grid" aria-label="Commandes par plateforme">
+    <article class="card download-card reveal"><span class="card-tag">Arch Linux</span><h2>Linux</h2><p>Rust, GTK4 et pkgconf via pacman.</p><pre class="code-block" id="arch-commands"><code>sudo pacman -S --needed rust gtk4 pkgconf
+git clone https://github.com/imDuduOff/Launchy-GTK.git
+cd Launchy-GTK
+cargo build --release -p launchy-gtk -p launchy-cli -p launchy-gamecheck
+sudo install -m755 target/release/launchy /usr/local/bin/launchy
+sudo install -m755 target/release/launchy-cli /usr/local/bin/launchy-cli
+sudo install -m755 target/release/launchy-gamecheck /usr/local/bin/launchy-gamecheck</code></pre><button class="button button-secondary button-small copy-button" type="button" data-copy="#arch-commands">Copier les commandes</button></article>
+    <article class="card download-card reveal"><span class="card-tag">Windows</span><h2>Windows</h2><p>Environnement de développement MSYS2 UCRT pour GTK4.</p><pre class="code-block" id="windows-commands"><code>winget install MSYS2.MSYS2
+C:\msys64\usr\bin\bash.exe -lc "pacman -S --needed mingw-w64-ucrt-x86_64-toolchain mingw-w64-ucrt-x86_64-gtk4 mingw-w64-ucrt-x86_64-pkgconf"
+C:\msys64\usr\bin\bash.exe -lc "cd /c/chemin/vers/Launchy-GTK && cargo build --release -p launchy-gtk -p launchy-cli -p launchy-gamecheck"</code></pre><button class="button button-secondary button-small copy-button" type="button" data-copy="#windows-commands">Copier les commandes</button></article>
+    <article class="card download-card reveal"><span class="card-tag">macOS</span><h2>macOS</h2><p>Rustup, Homebrew, GTK4 et pkg-config.</p><pre class="code-block" id="macos-commands"><code>xcode-select --install
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+brew install gtk+4 pkg-config
+git clone https://github.com/imDuduOff/Launchy-GTK.git
+cd Launchy-GTK
+cargo build --release -p launchy-gtk -p launchy-cli -p launchy-gamecheck</code></pre><button class="button button-secondary button-small copy-button" type="button" data-copy="#macos-commands">Copier les commandes</button></article>
+  </section>
+  <section class="section"><div class="callout"><h2>Cataloguer un jeu</h2><p>Dans Launchy, ouvrez « Télécharger depuis le catalogue », saisissez l’identifiant, le titre et le nom du fichier. L’application appellera <span class="mono">https://games.launchy.vynora.fr/game/&lt;id&gt;</span>.</p><label for="game-id">Identifiant du jeu</label><input id="game-id" data-game-id type="text" placeholder="ex. aurora-quest"></div></section>
+</main><footer class="footer container">
+  <a class="brand" href="../index.html"><img src="../assets/icons/brand/logo.svg" alt="" width="28" height="28">Launchy</a>
+  <span>© <span data-year></span> Launchy · Rust + GTK</span>
+  <div class="footer-links"><a href="https://github.com/imDuduOff/Launchy-GTK">GitHub</a><a href="../pages/architecture.html">Documentation</a><a href="mailto:hello@launchy.vynora.fr">Contact</a></div>
+</footer>
+<script src="../assets/js/data.js" defer></script>
+<script src="../assets/js/components.js" defer></script>
+<script src="../assets/js/parallax.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

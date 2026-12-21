@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <radialGradient id="night" cx="0" cy="0" r="1" gradientTransform="translate(640 360) rotate(90) scale(720 1280)">
+    <stop stop-color="#273244"/>
+    <stop offset="1" stop-color="#080B12"/>
+  </radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#night)"/>
+<circle cx="1020" cy="150" r="82" fill="#E0E7FF" opacity=".85"/>
+<circle cx="990" cy="125" r="82" fill="#111827"/>
+<g fill="#C4B5FD"><circle cx="170" cy="150" r="3"/><circle cx="300" cy="90" r="2"/><circle cx="480" cy="210" r="3"/><circle cx="760" cy="120" r="2"/><circle cx="860" cy="300" r="3"/></g>
+<path d="M0 600 220 420l160 130 230-220 230 220 180-130 260 180v120H0Z" fill="#111827"/>
+</svg>

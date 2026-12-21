@@ -1,0 +1,17 @@
+[
+  {
+    "id": "8f14e45f-ea3d-4f2f-9f4f-3f7f7f7f7f7f",
+    "request": {
+      "remote_id": "example-game",
+      "title": "Example Game",
+      "file_name": "example-game.zip",
+      "destination_dir": "/home/user/LaunchyGames"
+    },
+    "url": "https://games.launchy.vynora.fr/game/example-game",
+    "status": "completed",
+    "progress": 1.0,
+    "error": null,
+    "created_at": "2026-01-01T00:00:00Z",
+    "completed_at": "2026-01-01T00:01:00Z"
+  }
+]

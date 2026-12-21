@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez l’architecture modulaire Rust, GTK, les services et le site Launchy.">
+  <meta name="theme-color" content="#090d16">
+  <meta property="og:title" content="Architecture">
+  <meta property="og:description" content="Découvrez l’architecture modulaire Rust, GTK, les services et le site Launchy.">
+  <meta property="og:image" content="../assets/images/og-cover.svg">
+  <title>Architecture · Launchy</title>
+  <link rel="icon" href="../assets/icons/brand/logo.svg" type="image/svg+xml">
+  <link rel="manifest" href="../site.webmanifest">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/pages.css">
+  <link rel="stylesheet" href="../assets/css/animations.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head><body data-base="../">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<nav class="navbar" aria-label="Navigation principale">
+  <a class="brand" href="../index.html"><img src="../assets/icons/brand/logo.svg" alt="" width="34" height="34">Launchy</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><img src="../assets/icons/navigation/menu.svg" alt=""></button>
+  <div class="nav-links" id="nav-links">
+    <a href="../index.html">Accueil</a>
+    <a href="../pages/games.html">Jeux</a>
+    <a href="../pages/architecture.html" aria-current="page">Architecture</a>
+    <a href="../pages/gamecheck.html">GameCheck</a>
+  </div>
+  <div class="nav-actions"><a class="button button-primary button-small" href="../pages/download.html">Obtenir Launchy</a></div>
+</nav>
+<main id="main" class="container">
+  <section class="page-hero"><div class="breadcrumbs"><a href="../index.html">Accueil</a><span>/</span><span>Architecture</span></div><span class="eyebrow">Architecture modulaire</span><h1>Des briques claires.<br>Un projet qui dure.</h1><p>Launchy sépare le domaine, la persistance, les services, l’interface et le moniteur pour limiter les changements en cascade.</p></section>
+  <section class="section"><div class="split"><div><span class="eyebrow">Workspace Rust</span><h2>Quatre crates, une vision.</h2><p><span class="mono">launchy-core</span> contient les modèles et les services. <span class="mono">launchy-gtk</span> gère la vue. <span class="mono">launchy-cli</span> automatise. <span class="mono">launchy-gamecheck</span> observe les processus.</p><img class="split-image parallax-layer" data-parallax="0.04" src="../assets/images/architecture.svg" alt="Diagramme des couches Launchy" width="720" height="520"></div><div class="architecture-stack">
+    <div class="architecture-layer reveal"><strong>PRESENTATION</strong><p>GTK4, controllers et CSS natif.</p></div>
+    <div class="architecture-layer reveal"><strong>APPLICATION</strong><p>Library, Launch, Download et Onboarding services.</p></div>
+    <div class="architecture-layer reveal"><strong>DOMAIN</strong><p>Games, Settings, Downloads et events typés avec serde.</p></div>
+    <div class="architecture-layer reveal"><strong>INFRASTRUCTURE</strong><p>JSON atomic writes, process API et platform samplers.</p></div>
+  </div></div></section>
+  <section class="section" id="catalogue"><div class="section-heading reveal"><span class="eyebrow">Catalogue</span><h2>Une route prévisible.</h2><p>Le service de catalogue construit les requêtes et valide les noms de fichiers avant toute écriture.</p></div><pre class="code-block reveal"><code>GET https://games.launchy.vynora.fr/game/:id</code></pre></section>
+</main><footer class="footer container">
+  <a class="brand" href="../index.html"><img src="../assets/icons/brand/logo.svg" alt="" width="28" height="28">Launchy</a>
+  <span>© <span data-year></span> Launchy · Rust + GTK</span>
+  <div class="footer-links"><a href="https://github.com/imDuduOff/Launchy-GTK">GitHub</a><a href="../pages/architecture.html">Documentation</a><a href="mailto:hello@launchy.vynora.fr">Contact</a></div>
+</footer>
+<script src="../assets/js/data.js" defer></script>
+<script src="../assets/js/components.js" defer></script>
+<script src="../assets/js/parallax.js" defer></script>
+<script src="../assets/js/app.js" defer></script>
+</body>
+</html>

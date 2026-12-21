@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["onboarded", "wallpaper", "theme", "download_dir", "launch_args", "gamecheck"],
+  "properties": {
+    "onboarded": {"type": "boolean"},
+    "wallpaper": {"enum": ["aurora", "midnight", "dune"]},
+    "theme": {"enum": ["system", "dark", "light"]},
+    "download_dir": {"type": "string", "minLength": 1},
+    "launch_args": {"type": "array", "items": {"type": "string"}},
+    "gamecheck": {"$ref": "gamecheck.schema.json"}
+  }
+}

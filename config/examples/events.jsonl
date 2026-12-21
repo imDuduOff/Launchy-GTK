@@ -1,0 +1,2 @@
+{"kind":"game_launched","message":"Example Game launched","created_at":"2026-01-01T00:00:00Z"}
+{"kind":"gamecheck_alert","message":"critical health event detected","created_at":"2026-01-01T00:01:00Z"}

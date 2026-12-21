@@ -1,0 +1,24 @@
+.launchy-window {
+    background: #10131a;
+    color: #f4f6fb;
+}
+
+.application-title {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.status-bar {
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #1b2230;
+    color: #b8c4d8;
+}
+
+.status-error {
+    color: #ff9b9b;
+}
+
+entry, expander, scrolledwindow {
+    color: #f4f6fb;
+}

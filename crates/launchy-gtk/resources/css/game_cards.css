@@ -1,0 +1,23 @@
+.games-list {
+    background: #151b27;
+    border-radius: 16px;
+}
+
+.game-card {
+    background: #202a3a;
+    border-radius: 12px;
+}
+
+.game-title {
+    font-size: 17px;
+    font-weight: 650;
+}
+
+.game-status {
+    color: #9eacc2;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 700;
+}

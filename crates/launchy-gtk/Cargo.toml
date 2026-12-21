@@ -1,0 +1,17 @@
+[package]
+name = "launchy-gtk"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+gdk = { package = "gdk4", version = "0.9" }
+glib = "0.20"
+gtk = { package = "gtk4", version = "0.9", features = ["v4_12"] }
+launchy-core.workspace = true
+uuid.workspace = true
+
+[[bin]]
+name = "launchy"
+path = "src/main.rs"

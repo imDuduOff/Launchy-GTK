@@ -1,0 +1,16 @@
+{
+  "name": "Launchy",
+  "short_name": "Launchy",
+  "description": "Votre bibliothèque de jeux Rust et GTK",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "icons": [
+    {
+      "src": "assets/icons/brand/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
