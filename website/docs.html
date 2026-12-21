@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Installation et compilation de Launchy sur Arch Linux, Windows et macOS.">
+  <title>Documentation — Launchy</title>
+  <link rel="icon" href="assets/icons/brand/launchy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layouts.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="module" src="assets/js/core/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header" data-header>
+    <nav class="navbar container" aria-label="Navigation principale">
+      <a class="brand" href="index.html"><img src="assets/icons/brand/launchy.svg" alt=""><span>Launchy</span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><img src="assets/icons/interface/menu.svg" alt=""></button>
+      <div class="nav-links" id="nav-links" data-nav-links><a href="index.html">Accueil</a><a href="gamecheck.html">GameCheck</a><a href="downloads.html">Jeux</a><a href="docs.html" aria-current="page">Documentation</a></div>
+      <div class="nav-actions"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Changer de thème"><span aria-hidden="true">◐</span></button><a class="button button-primary button-small nav-cta" href="#install">Installer</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero container"><div data-reveal><p class="eyebrow">Documentation</p><h1>De l’installation<br><span class="severity-minor">au premier lancement.</span></h1><p>Launchy est un workspace Rust de trois crates. Les commandes ci-dessous utilisent les paquets natifs GTK 4 et libadwaita.</p></div></section>
+    <section class="section container prose" id="install" data-reveal>
+      <h2>Arch Linux</h2>
+      <pre>sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita librsvg rustup
+rustup default stable
+git clone https://github.com/imDuduOff/Launchy-GTK.git
+cd Launchy-GTK
+cargo build --workspace
+cargo run -p launchy</pre>
+      <p>Le binaire GameCheck est compilé en même temps que l’application. Pour une installation locale :</p>
+      <pre>cargo install --path crates/launchy --locked
+cargo install --path crates/launchy-gamecheck --locked</pre>
+    </section>
+    <section class="section container prose" data-reveal>
+      <h2>Windows</h2>
+      <p>Dans un environnement MSYS2 UCRT64 avec Rust, GTK 4 et libadwaita :</p>
+      <pre>pacman -S mingw-w64-ucrt-x86_64-gtk4 \\
+  mingw-w64-ucrt-x86_64-libadwaita \\
+  mingw-w64-ucrt-x86_64-librsvg \\
+  mingw-w64-ucrt-x86_64-rust
+cargo build --release -p launchy -p launchy-gamecheck</pre>
+      <p>La compilation croisée depuis Arch nécessite une chaîne GTK Windows complète ; les commandes natives MSYS2 sont la voie la plus fiable.</p>
+    </section>
+    <section class="section container prose" data-reveal>
+      <h2>macOS</h2>
+      <pre>brew install gtk4 libadwaita librsvg pkg-config rustup
+rustup default stable
+cargo build --workspace</pre>
+      <p>La disponibilité des paquets libadwaita dépend de la version de Homebrew. Le code GameCheck utilise le chemin UNIX sur macOS.</p>
+    </section>
+    <section class="section container prose" id="gamecheck" data-reveal>
+      <h2>GameCheck</h2>
+      <pre>launchy-gamecheck \\
+  --game-id alpine \\
+  --pid 4242 \\
+  --events alpine.events.jsonl \\
+  --report alpine.report.jsonl</pre>
+      <p>Les options `--no-stop-minor`, `--no-stop-moderate` et `--no-stop-critical` permettent d’adapter les arrêts. Une sévérité critique active toujours le blocage local des lancements.</p>
+    </section>
+    <section class="section container prose" id="downloads" data-reveal>
+      <h2>Téléchargements</h2>
+      <p>Le client utilise HTTPS, refuse les identifiants contenant des caractères de traversal et valide chaque paquet avec sa taille et son SHA-256. Consultez <a class="severity-minor" href="downloads.html">la page Jeux</a> pour le format du manifeste.</p>
+    </section>
+    <section class="section container"><div class="cta" data-reveal><h2>Prêt à explorer le code ?</h2><p>Le dépôt contient les tests Rust, les tests du site et les guides complets.</p><div class="hero-actions"><a class="button button-primary" href="https://github.com/imDuduOff/Launchy-GTK">Ouvrir GitHub</a><a class="button button-ghost" href="index.html">Retour à l’accueil</a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner container"><p>Launchy · Documentation</p><div class="footer-links"><a href="index.html">Accueil</a><a href="gamecheck.html">GameCheck</a></div></div></footer>
+</body>
+</html>

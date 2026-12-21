@@ -1,0 +1,143 @@
+:root {
+  color-scheme: dark;
+  --bg: #0c0d12;
+  --bg-soft: #12141c;
+  --surface: #191c27;
+  --surface-strong: #222636;
+  --text: #f4f5fb;
+  --muted: #a4a9bb;
+  --line: rgba(255, 255, 255, 0.11);
+  --accent: #8ab4ff;
+  --accent-strong: #5b8def;
+  --purple: #c39bf5;
+  --green: #7ce2b1;
+  --orange: #ffc078;
+  --red: #ff8f9f;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.32);
+  --radius: 20px;
+  --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f5f6fb;
+  --bg-soft: #eceef7;
+  --surface: #ffffff;
+  --surface-strong: #f0f2fa;
+  --text: #171923;
+  --muted: #606779;
+  --line: rgba(23, 25, 35, 0.12);
+  --accent: #3568c8;
+  --accent-strong: #2856b5;
+  --purple: #7950b5;
+  --green: #197a52;
+  --orange: #9a5b00;
+  --red: #b42348;
+  --shadow: 0 24px 70px rgba(38, 45, 80, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.6;
+  transition: background-color 240ms ease, color 240ms ease;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 12% 8%, rgba(91, 141, 239, 0.16), transparent 32%), radial-gradient(circle at 88% 20%, rgba(195, 155, 245, 0.12), transparent 30%);
+  content: "";
+  pointer-events: none;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1, h2, h3 {
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+h1 {
+  font-size: clamp(2.7rem, 7vw, 5.8rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+p {
+  color: var(--muted);
+}
+
+code, pre {
+  font-family: var(--mono);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.container {
+  width: min(1180px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--bg);
+  transform: translateY(-160%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}

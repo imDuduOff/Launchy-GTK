@@ -1,0 +1,15 @@
+[package]
+name = "launchy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+launchy-core = { path = "../launchy-core" }
+gtk4.workspace = true
+libadwaita.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
