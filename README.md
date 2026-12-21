@@ -29,7 +29,7 @@ Les polices ne sont pas embarquées. L’interface utilise la pile système `sys
 ## Démarrage rapide sous Arch Linux
 
 ```bash
-sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita rustup
+sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita librsvg rustup
 rustup default stable
 cargo build --workspace
 cargo run -p launchy

@@ -18,6 +18,7 @@ pacman -S --needed mingw-w64-ucrt-x86_64-gcc \
   mingw-w64-ucrt-x86_64-pkgconf \
   mingw-w64-ucrt-x86_64-gtk4 \
   mingw-w64-ucrt-x86_64-libadwaita \
+  mingw-w64-ucrt-x86_64-librsvg \
   mingw-w64-ucrt-x86_64-rust
 cargo build --release --workspace
 ```
@@ -27,7 +28,7 @@ Pour une compilation croisée depuis Arch, il faut une chaîne MinGW-w64 contena
 ## macOS avec Homebrew
 
 ```bash
-brew install gtk4 libadwaita pkg-config rustup
+brew install gtk4 libadwaita librsvg pkg-config rustup
 rustup default stable
 cargo build --release --workspace
 ```

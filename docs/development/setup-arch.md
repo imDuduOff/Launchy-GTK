@@ -3,13 +3,13 @@
 ## Dépendances système
 
 ```bash
-sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita rust
+sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita librsvg rust
 ```
 
 Pour utiliser rustup à la place du paquet `rust` :
 
 ```bash
-sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita rustup
+sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita librsvg rustup
 rustup default stable
 ```
 

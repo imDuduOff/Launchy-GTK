@@ -19,13 +19,18 @@ pub const ERROR: &[u8] = include_bytes!("../../resources/icons/status/error.svg"
 pub const CRITICAL: &[u8] = include_bytes!("../../resources/icons/status/critical.svg");
 
 pub fn image(bytes: &[u8]) -> Image {
-    let loader = gdk_pixbuf::PixbufLoader::with_type("image/svg+xml")
-        .expect("SVG loader is available with GTK");
-    loader.write(bytes).expect("embedded SVG must be valid");
-    loader.close().expect("embedded SVG must decode");
-    let pixbuf = loader.pixbuf().expect("embedded SVG must decode");
-    let texture = gdk::Texture::for_pixbuf(&pixbuf);
-    let image = Image::from_paintable(Some(&texture));
+    let image = match svg_texture(bytes) {
+        Some(texture) => Image::from_paintable(Some(&texture)),
+        None => Image::from_icon_name("image-x-generic"),
+    };
     image.set_pixel_size(20);
     image
+}
+
+fn svg_texture(bytes: &[u8]) -> Option<gdk::Texture> {
+    let loader = gdk_pixbuf::PixbufLoader::with_type("image/svg+xml").ok()?;
+    loader.write(bytes).ok()?;
+    loader.close().ok()?;
+    let pixbuf = loader.pixbuf()?;
+    Some(gdk::Texture::for_pixbuf(&pixbuf))
 }

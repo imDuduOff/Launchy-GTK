@@ -27,7 +27,7 @@
     <section class="page-hero container"><div data-reveal><p class="eyebrow">Documentation</p><h1>De l’installation<br><span class="severity-minor">au premier lancement.</span></h1><p>Launchy est un workspace Rust de trois crates. Les commandes ci-dessous utilisent les paquets natifs GTK 4 et libadwaita.</p></div></section>
     <section class="section container prose" id="install" data-reveal>
       <h2>Arch Linux</h2>
-      <pre>sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita rustup
+      <pre>sudo pacman -S --needed base-devel pkgconf gtk4 libadwaita librsvg rustup
 rustup default stable
 git clone https://github.com/imDuduOff/Launchy-GTK.git
 cd Launchy-GTK
@@ -42,13 +42,14 @@ cargo install --path crates/launchy-gamecheck --locked</pre>
       <p>Dans un environnement MSYS2 UCRT64 avec Rust, GTK 4 et libadwaita :</p>
       <pre>pacman -S mingw-w64-ucrt-x86_64-gtk4 \\
   mingw-w64-ucrt-x86_64-libadwaita \\
+  mingw-w64-ucrt-x86_64-librsvg \\
   mingw-w64-ucrt-x86_64-rust
 cargo build --release -p launchy -p launchy-gamecheck</pre>
       <p>La compilation croisée depuis Arch nécessite une chaîne GTK Windows complète ; les commandes natives MSYS2 sont la voie la plus fiable.</p>
     </section>
     <section class="section container prose" data-reveal>
       <h2>macOS</h2>
-      <pre>brew install gtk4 libadwaita pkg-config rustup
+      <pre>brew install gtk4 libadwaita librsvg pkg-config rustup
 rustup default stable
 cargo build --workspace</pre>
       <p>La disponibilité des paquets libadwaita dépend de la version de Homebrew. Le code GameCheck utilise le chemin UNIX sur macOS.</p>
