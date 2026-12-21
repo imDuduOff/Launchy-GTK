@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Launchy, le lanceur de jeux Rust avec GTK, libadwaita, téléchargements vérifiés et GameCheck.">
+  <title>Launchy — Votre bibliothèque, sans friction</title>
+  <link rel="icon" href="assets/icons/brand/launchy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layouts.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="module" src="assets/js/core/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header" data-header>
+    <nav class="navbar container" aria-label="Navigation principale">
+      <a class="brand" href="index.html" aria-label="Launchy, accueil"><img src="assets/icons/brand/launchy.svg" alt=""><span>Launchy</span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><img src="assets/icons/interface/menu.svg" alt=""></button>
+      <div class="nav-links" id="nav-links" data-nav-links>
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="gamecheck.html">GameCheck</a>
+        <a href="downloads.html">Jeux</a>
+        <a href="docs.html">Documentation</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Changer de thème"><span aria-hidden="true">◐</span></button>
+        <a class="button button-primary button-small nav-cta" href="docs.html">Installer</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow">Lanceur open source</p>
+        <h1>Votre bibliothèque.<br><span>Sans friction.</span></h1>
+        <p>Launchy réunit vos jeux locaux et vos téléchargements dans une interface GTK moderne, avec une surveillance discrète et des rapports lisibles.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="docs.html">Commencer <img src="assets/icons/interface/arrow.svg" alt="" width="18" height="18"></a>
+          <a class="button button-ghost" href="gamecheck.html">Découvrir GameCheck</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong data-counter="3">3</strong>crates Rust</div>
+          <div><strong data-counter="4">4</strong>pages du site</div>
+          <div><strong data-counter="0">0</strong>dépendance externe</div>
+        </div>
+      </div>
+      <div class="hero-visual parallax-layer" data-parallax data-speed="0.055" data-reveal>
+        <img src="assets/illustrations/hero.svg" alt="Interface Launchy avec une bibliothèque de jeux et des cartes colorées" width="720" height="620">
+      </div>
+    </section>
+    <section class="section container" aria-labelledby="features-title">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">Conçu pour durer</p>
+        <h2 id="features-title">Une base claire, une interface vivante.</h2>
+        <p>La logique est séparée de l’interface pour rester testable, lisible et facile à faire évoluer.</p>
+      </div>
+      <div class="grid-3 stagger">
+        <article class="card" data-reveal>
+          <div class="card-icon"><img src="assets/icons/interface/arrow.svg" alt=""></div>
+          <h3>Bibliothèque locale</h3>
+          <p>Ajoutez un exécutable, retrouvez vos favoris et lancez directement sans passer par un shell.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="card-icon"><img src="assets/icons/interface/download.svg" alt=""></div>
+          <h3>Téléchargements vérifiés</h3>
+          <p>Chaque paquet passe par un manifeste HTTPS, un contrôle de taille et une empreinte SHA-256.</p>
+        </article>
+        <article class="card" data-reveal>
+          <div class="card-icon"><img src="assets/icons/brand/gamecheck.svg" alt=""></div>
+          <h3>GameCheck</h3>
+          <p>Des diagnostics JSON Lines sont analysés en continu pour demander un arrêt propre du jeu.</p>
+        </article>
+      </div>
+    </section>
+    <section class="section container split" aria-labelledby="library-title">
+      <div class="split-visual parallax-layer" data-parallax data-speed="0.025" data-reveal>
+        <img src="assets/illustrations/library.svg" alt="Aperçu de la bibliothèque Launchy" width="640" height="480">
+      </div>
+      <div data-reveal>
+        <p class="eyebrow">Interface native</p>
+        <h2 id="library-title">GTK 4 rencontre libadwaita.</h2>
+        <p>Un onboarding guidé permet de choisir son dossier de jeux et son wallpaper. Les icônes SVG sont embarquées dans l’application.</p>
+        <ul class="feature-list">
+          <li>Aucune police ou ressource distante à installer.</li>
+          <li>Configuration TOML et catalogue JSON persistants.</li>
+          <li>Thème clair et sombre sur le site, style Adwaita dans l’app.</li>
+        </ul>
+        <div class="hero-actions"><a class="button" href="docs.html">Voir l’architecture</a></div>
+      </div>
+    </section>
+    <section class="section container" aria-labelledby="gamecheck-title">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">Launchy GameCheck™</p>
+        <h2 id="gamecheck-title">Une erreur ne passe pas inaperçue.</h2>
+        <p>GameCheck classe les diagnostics et demande l’arrêt du processus. En critique, il bloque aussi les lancements suivants sans modifier le système d’exploitation.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card severity" data-reveal><img src="assets/icons/status/minor.svg" alt=""><div><h3 class="severity-minor">Mineur</h3><p>Rapport conservé et arrêt propre selon la configuration.</p></div></article>
+        <article class="card severity" data-reveal><img src="assets/icons/status/moderate.svg" alt=""><div><h3 class="severity-moderate">Modéré</h3><p>Diagnostic structuré, processus arrêté et rapport écrit.</p></div></article>
+        <article class="card severity" data-reveal><img src="assets/icons/status/critical.svg" alt=""><div><h3 class="severity-critical">Critique</h3><p>Arrêt du jeu et blocage de ses futurs lancements.</p></div></article>
+      </div>
+      <div class="terminal" data-reveal>
+        <div class="terminal-bar"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span>launchy-gamecheck</span></div>
+        <pre><span class="prompt">$</span> launchy-gamecheck --game-id alpine --pid 4242 --events game.jsonl
+<span class="warning">diagnostic</span> severity=moderate code=out_of_memory
+<span class="success">process</span> SIGTERM envoyé, délai de grâce respecté
+<span class="critical">report</span> JSON Lines écrit dans gamecheck/report.jsonl</pre>
+      </div>
+      <div class="hero-actions"><a class="button button-primary" href="gamecheck.html">Explorer GameCheck <img src="assets/icons/interface/arrow.svg" alt="" width="18" height="18"></a></div>
+    </section>
+    <section class="section container" aria-labelledby="download-title">
+      <div class="cta" data-reveal>
+        <p class="eyebrow">Catalogue distant</p>
+        <h2 id="download-title">Un identifiant. Un manifeste. Un paquet vérifié.</h2>
+        <p>L’endpoint `games.launchy.vynora.fr/game/:id` est prêt à être consommé par Launchy. Le CDN reste une étape séparée.</p>
+        <div class="hero-actions"><a class="button button-primary" href="downloads.html">Voir le flux de téléchargement</a><a class="button button-ghost" href="docs.html">Installer Launchy</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <p>Launchy · Rust, GTK 4 et libadwaita</p>
+      <div class="footer-links"><a href="docs.html">Documentation</a><a href="https://github.com/imDuduOff/Launchy-GTK">GitHub <img src="assets/icons/interface/github.svg" alt="" width="16" height="16" style="display:inline-block;vertical-align:middle"></a></div>
+    </div>
+  </footer>
+</body>
+</html>

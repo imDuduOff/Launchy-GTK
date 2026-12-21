@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Flux de téléchargement Launchy depuis games.launchy.vynora.fr.">
+  <title>Jeux et téléchargements — Launchy</title>
+  <link rel="icon" href="assets/icons/brand/launchy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layouts.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="module" src="assets/js/core/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header" data-header>
+    <nav class="navbar container" aria-label="Navigation principale">
+      <a class="brand" href="index.html"><img src="assets/icons/brand/launchy.svg" alt=""><span>Launchy</span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><img src="assets/icons/interface/menu.svg" alt=""></button>
+      <div class="nav-links" id="nav-links" data-nav-links><a href="index.html">Accueil</a><a href="gamecheck.html">GameCheck</a><a href="downloads.html" aria-current="page">Jeux</a><a href="docs.html">Documentation</a></div>
+      <div class="nav-actions"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Changer de thème"><span aria-hidden="true">◐</span></button><a class="button button-primary button-small nav-cta" href="docs.html">Installer</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero container">
+      <div data-reveal><p class="eyebrow">Catalogue distant</p><h1>Vos jeux, <span class="hero-copy">vérifiés avant tout.</span></h1><p>Launchy consulte un manifeste depuis `games.launchy.vynora.fr/game/:id`, puis écrit le paquet dans un fichier temporaire avant de le valider.</p><div class="hero-actions"><a class="button button-primary" href="#endpoint">Essayer l’endpoint</a><a class="button button-ghost" href="docs.html#downloads">Guide technique</a></div></div>
+    </section>
+    <section class="section container split">
+      <div class="split-visual parallax-layer" data-parallax data-speed="0.035" data-reveal><img src="assets/illustrations/downloads.svg" alt="Téléchargement Launchy avec une flèche et un anneau de validation" width="640" height="480"></div>
+      <div data-reveal>
+        <p class="eyebrow">Parcours sécurisé</p><h2>Du manifest au fichier final.</h2>
+        <ol class="feature-list"><li>Validation de l’identifiant et de l’URL HTTPS.</li><li>Lecture du manifeste JSON et contrôle de sa cohérence.</li><li>Écriture dans un fichier `.download.part`.</li><li>Contrôle de la taille et du SHA-256 avant renommage.</li></ol>
+      </div>
+    </section>
+    <section class="section container" id="endpoint">
+      <div class="card" data-reveal>
+        <p class="eyebrow">Démo locale</p><h2>Construire une URL de jeu</h2><p>Cette démo ne contacte pas le serveur. Elle montre simplement l’URL que Launchy utilisera.</p>
+        <form class="form-row" data-endpoint-form>
+          <div class="field" style="flex:1"><label for="game-id">Identifiant du jeu</label><input id="game-id" name="game-id" type="text" placeholder="ex. alpine-1" autocomplete="off"></div>
+          <button class="button button-primary" type="submit">Générer l’URL</button>
+        </form>
+        <p class="form-output" data-endpoint-output aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="section container prose" data-reveal>
+      <h2>Format de manifeste attendu</h2>
+      <pre>{
+  "id": "alpine-1",
+  "title": "Alpine",
+  "version": "1.0.0",
+  "url": "https://cdn.example.invalid/alpine.zip",
+  "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "size_bytes": 42
+}</pre>
+      <p>Le CDN de paquets reste à construire. L’application et la validation du manifeste sont déjà séparées pour permettre son intégration sans réécrire le catalogue.</p>
+      <div class="hero-actions"><a class="button button-primary" href="docs.html#downloads">Voir l’implémentation</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner container"><p>Launchy · Téléchargements</p><div class="footer-links"><a href="index.html">Accueil</a><a href="gamecheck.html">GameCheck</a></div></div></footer>
+</body>
+</html>

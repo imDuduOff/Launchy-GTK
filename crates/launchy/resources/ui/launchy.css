@@ -1,0 +1,51 @@
+window, dialog {
+  background-color: @window_bg_color;
+  color: @window_fg_color;
+  font-family: system-ui, Cantarell, "Noto Sans", "Segoe UI", sans-serif;
+}
+.onboarding {
+  background: linear-gradient(145deg, alpha(@accent_color, 0.16), alpha(@purple_color, 0.08));
+  border-radius: 24px;
+  padding: 24px;
+}
+.card {
+  background-color: alpha(@card_bg_color, 0.92);
+  border: 1px solid alpha(@borders, 0.35);
+  border-radius: 16px;
+  box-shadow: 0 4px 18px alpha(@shadow_color, 0.10);
+}
+.card:hover {
+  border-color: alpha(@accent_color, 0.65);
+}
+.empty-state {
+  padding: 48px;
+}
+.empty-state image {
+  opacity: 0.65;
+}
+.title-1 {
+  font-size: 32px;
+  font-weight: 800;
+}
+.title-2 {
+  font-size: 24px;
+  font-weight: 700;
+}
+.title-3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+.heading {
+  font-size: 16px;
+  font-weight: 700;
+}
+button.suggested-action {
+  border-radius: 10px;
+}
+stack > sidebar,
+stackswitcher {
+  margin: 12px;
+}
+label.dim-label {
+  opacity: 0.72;
+}

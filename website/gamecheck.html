@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Launchy GameCheck, surveillance des diagnostics et arrêt propre des jeux.">
+  <title>GameCheck — Launchy</title>
+  <link rel="icon" href="assets/icons/brand/launchy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/layouts.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script type="module" src="assets/js/core/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header" data-header>
+    <nav class="navbar container" aria-label="Navigation principale">
+      <a class="brand" href="index.html"><img src="assets/icons/brand/launchy.svg" alt=""><span>Launchy</span></a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><img src="assets/icons/interface/menu.svg" alt=""></button>
+      <div class="nav-links" id="nav-links" data-nav-links>
+        <a href="index.html">Accueil</a><a href="gamecheck.html" aria-current="page">GameCheck</a><a href="downloads.html">Jeux</a><a href="docs.html">Documentation</a>
+      </div>
+      <div class="nav-actions"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Changer de thème"><span aria-hidden="true">◐</span></button><a class="button button-primary button-small nav-cta" href="docs.html">Installer</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero container">
+      <div data-reveal>
+        <p class="eyebrow">Launchy GameCheck™</p>
+        <h1>Surveiller le jeu.<br><span class="severity-critical">Protéger la session.</span></h1>
+        <p>Un binaire Rust léger lit les diagnostics du jeu, classe chaque erreur et coordonne un arrêt propre. Aucun service système n’est modifié.</p>
+        <div class="hero-actions"><a class="button button-primary" href="docs.html#gamecheck">Lire le guide</a><a class="button button-ghost" href="https://github.com/imDuduOff/Launchy-GTK">Code source</a></div>
+      </div>
+    </section>
+    <section class="section container split">
+      <div data-reveal><img src="assets/illustrations/gamecheck.svg" alt="Bouclier GameCheck entouré d’un anneau de surveillance" width="640" height="480"></div>
+      <div class="prose" data-reveal>
+        <p class="eyebrow">Flux de diagnostic</p>
+        <h2>Du signal à la décision.</h2>
+        <p>Le moniteur conserve sa position dans le fichier JSON Lines, ignore les lignes partielles et détecte la troncature du fichier. Chaque événement est écrit dans un rapport horodaté.</p>
+        <ul class="feature-list"><li>Interrogation du PID toutes les 250 ms par défaut.</li><li>SIGTERM puis délai de grâce configurable.</li><li>SIGKILL uniquement si le processus ne répond plus.</li></ul>
+      </div>
+    </section>
+    <section class="section container" aria-labelledby="severity-title">
+      <div class="section-heading" data-reveal><p class="eyebrow">Classification</p><h2 id="severity-title">Trois niveaux, des actions explicites.</h2></div>
+      <div class="grid-3">
+        <article class="card severity" data-reveal><img src="assets/icons/status/minor.svg" alt=""><div><h3 class="severity-minor">Mineur</h3><p>Shader, texture ou audio. Le rapport indique la sévérité et le stop est configurable.</p></div></article>
+        <article class="card severity" data-reveal><img src="assets/icons/status/moderate.svg" alt=""><div><h3 class="severity-moderate">Modéré</h3><p>Mémoire, crash ou erreur inconnue. La session est arrêtée proprement.</p></div></article>
+        <article class="card severity" data-reveal><img src="assets/icons/status/critical.svg" alt=""><div><h3 class="severity-critical">Critique</h3><p>Noyau, filesystem ou sécurité. Le jeu est arrêté et son lancement suivant bloqué.</p></div></article>
+      </div>
+    </section>
+    <section class="section container">
+      <div class="terminal" data-reveal>
+        <div class="terminal-bar"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span>events.jsonl</span></div>
+        <pre><span class="success">{"game_id":"alpine","code":"shader","message":"shader compilation failed"}</span>
+<span class="warning">{"game_id":"alpine","code":"memory","message":"out of memory"}</span>
+<span class="critical">{"game_id":"alpine","code":"kernel","message":"kernel panic"}</span>
+<span class="prompt">$</span> rapport: severity=critical, launch_blocked=true</pre>
+      </div>
+    </section>
+    <section class="section container prose" data-reveal>
+      <h2>Une réponse prudente par défaut</h2>
+      <p>GameCheck ne supprime pas de fichiers, ne change pas de permissions et ne désactive aucun service. Une erreur critique produit une décision locale et traçable : arrêter le jeu et empêcher son nouveau lancement jusqu’à intervention.</p>
+      <div class="hero-actions"><a class="button button-primary" href="docs.html#gamecheck">Configuration GameCheck</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-inner container"><p>Launchy · GameCheck</p><div class="footer-links"><a href="index.html">Accueil</a><a href="docs.html">Documentation</a></div></div></footer>
+</body>
+</html>
