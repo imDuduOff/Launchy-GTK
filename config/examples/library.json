@@ -1,0 +1,18 @@
+{
+  "games": [
+    {
+      "id": "8f14e45f-ea3d-4f2f-9f4f-3f7f7f7f7f7f",
+      "title": "Example Game",
+      "executable": "/home/user/Games/Example/Example",
+      "install_dir": "/home/user/Games/Example",
+      "source": "local",
+      "status": "installed",
+      "remote_id": null,
+      "created_at": "2026-01-01T00:00:00Z",
+      "updated_at": "2026-01-01T00:00:00Z",
+      "last_launched_at": null,
+      "playtime_seconds": 0,
+      "last_error": null
+    }
+  ]
+}

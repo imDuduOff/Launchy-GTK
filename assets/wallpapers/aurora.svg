@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#11182A"/>
+    <stop offset=".5" stop-color="#312E81"/>
+    <stop offset="1" stop-color="#0F766E"/>
+  </linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#8B5CF6" stop-opacity=".1"/>
+    <stop offset=".5" stop-color="#22D3EE" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#8B5CF6" stop-opacity=".1"/>
+  </linearGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#sky)"/>
+<circle cx="1040" cy="130" r="70" fill="#A5B4FC" opacity=".35"/>
+<path d="M-80 420C220 160 420 650 720 330s520-80 640 40V720H-80Z" fill="url(#wave)" opacity=".65"/>
+<path d="M-80 540C260 300 480 720 800 460s420-40 560 80v180H-80Z" fill="#11182A" opacity=".75"/>
+<g fill="#F4F6FB" opacity=".7"><circle cx="160" cy="110" r="3"/><circle cx="380" cy="180" r="2"/><circle cx="720" cy="90" r="3"/><circle cx="900" cy="230" r="2"/></g>
+</svg>

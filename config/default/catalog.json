@@ -1,0 +1,11 @@
+{
+  "base_url": "https://games.launchy.vynora.fr",
+  "games": [
+    {
+      "id": "example-game",
+      "title": "Example Game",
+      "description": "Exemple de fiche catalogue Launchy",
+      "file_name": "example-game.zip"
+    }
+  ]
+}

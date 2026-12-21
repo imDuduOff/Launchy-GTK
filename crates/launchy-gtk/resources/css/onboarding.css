@@ -1,0 +1,22 @@
+.onboarding-page {
+    background: linear-gradient(145deg, #11182a, #251b3a);
+}
+
+.onboarding-title {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.onboarding-subtitle {
+    color: #b8c4d8;
+    font-size: 16px;
+}
+
+.wallpaper-preview {
+    border-radius: 18px;
+}
+
+.wallpaper-choice {
+    padding: 8px 16px;
+    border-radius: 999px;
+}

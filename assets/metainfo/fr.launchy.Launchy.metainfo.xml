@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>fr.launchy.Launchy</id>
+  <name>Launchy</name>
+  <summary>Game library launcher</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Launchy organize local executables, remote games and GameCheck health monitoring.</p>
+  </description>
+  <launchable type="desktop-id">launchy.desktop</launchable>
+  <provides><binary>launchy</binary></provides>
+</component>

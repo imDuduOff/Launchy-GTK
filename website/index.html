@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Launchy est un lanceur de jeux Rust et GTK avec bibliothèque locale, catalogue et GameCheck.">
+  <meta name="theme-color" content="#090d16">
+  <meta property="og:title" content="Launchy">
+  <meta property="og:description" content="Launchy est un lanceur de jeux Rust et GTK avec bibliothèque locale, catalogue et GameCheck.">
+  <meta property="og:image" content="assets/images/og-cover.svg">
+  <title>Launchy · Launchy</title>
+  <link rel="icon" href="assets/icons/brand/logo.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head><body data-base="">
+<a class="skip-link" href="#main">Aller au contenu</a>
+<nav class="navbar" aria-label="Navigation principale">
+  <a class="brand" href="index.html"><img src="assets/icons/brand/logo.svg" alt="" width="34" height="34">Launchy</a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu"><img src="assets/icons/navigation/menu.svg" alt=""></button>
+  <div class="nav-links" id="nav-links">
+    <a href="index.html" aria-current="page">Accueil</a>
+    <a href="pages/games.html">Jeux</a>
+    <a href="pages/architecture.html">Architecture</a>
+    <a href="pages/gamecheck.html">GameCheck</a>
+  </div>
+  <div class="nav-actions"><a class="button button-primary button-small" href="pages/download.html">Obtenir Launchy</a></div>
+</nav>
+<main id="main">
+  <section class="hero container">
+    <div class="hero-copy animate-in">
+      <span class="eyebrow"><img src="assets/icons/features/shield.svg" alt="" width="18" height="18">Rust · GTK4 · GameCheck™</span>
+      <h1>Vos jeux.<br><span class="muted">Un seul endroit.</span></h1>
+      <p>Launchy rassemble vos exécutables, télécharge vos jeux depuis le catalogue et surveille leur santé avec une interface moderne, rapide et sans distraction.</p>
+      <div class="hero-actions"><a class="button button-primary" href="pages/download.html">Installer Launchy <img src="assets/icons/navigation/arrow.svg" alt=""></a><a class="button button-secondary" href="pages/architecture.html">Découvrir l’architecture</a></div>
+      <div class="stats">
+        <div class="stat"><strong>01</strong><span>bibliothèque unifiée</span></div>
+        <div class="stat"><strong>03</strong><span>niveaux d’alerte GameCheck</span></div>
+        <div class="stat"><strong>00</strong><span>dépendance d’assets externes</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="hero-image parallax-layer" data-parallax="0.06" src="assets/images/hero.svg" alt="Interface Launchy avec bibliothèque et commandes de jeux" width="700" height="560">
+      <img class="hero-orbit parallax-layer" data-parallax="0.14" src="assets/icons/features/palette.svg" alt="" width="90" height="90">
+    </div>
+  </section>
+  <section class="section container" id="fonctionnalites">
+    <div class="section-heading reveal"><span class="eyebrow">Pensé pour durer</span><h2>Simple à utiliser.<br>Solide à faire évoluer.</h2><p>Une architecture modulaire qui sépare les modèles, la persistance, les services et l’interface.</p></div>
+    <div class="grid">
+      <article class="card reveal"><div class="card-icon"><img src="assets/icons/features/library.svg" alt=""></div><span class="card-tag">Bibliothèque</span><h3>Vos jeux, vos règles</h3><p>Ajoutez un exécutable local ou référencez un jeu distant. Launchy conserve les informations dans un format JSON lisible.</p></article>
+      <article class="card reveal"><div class="card-icon"><img src="assets/icons/features/download.svg" alt=""></div><span class="card-tag">Catalogue</span><h3>Du catalogue au lancement</h3><p>Utilisez l’identifiant d’un jeu pour construire l’URL <span class="mono">games.launchy.vynora.fr/game/:id</span> et télécharger le fichier.</p></article>
+      <article class="card reveal"><div class="card-icon"><img src="assets/icons/features/shield.svg" alt=""></div><span class="card-tag">GameCheck™</span><h3>Une surveillance prudente</h3><p>Des seuils minimal, modéré et critique déclenchent des actions proportionnées, uniquement sur le processus de jeu.</p></article>
+    </div>
+  </section>
+  <section class="section container">
+    <div class="split">
+      <div class="reveal"><span class="eyebrow">Interface native</span><h2>Un lanceur qui se fond dans votre bureau.</h2><p>GTK4, CSS local, wallpapers SVG et onboarding guidé. Aucune police ou icône distante n’est chargée.</p><ul class="check-list"><li><img src="assets/icons/status/success.svg" alt="">Onboarding avec choix du wallpaper</li><li><img src="assets/icons/status/success.svg" alt="">Library persistante et services séparés</li><li><img src="assets/icons/status/success.svg" alt="">CLI et moniteur GameCheck inclus</li></ul><a class="button button-secondary" href="pages/architecture.html">Explorer le projet</a></div>
+      <img class="split-image parallax-layer reveal" data-parallax="0.04" src="assets/images/library.svg" alt="Aperçu de la bibliothèque Launchy" width="720" height="520">
+    </div>
+  </section>
+  <section class="section container"><div class="cta reveal"><span class="eyebrow">Prêt à jouer ?</span><h2>Installez Launchy sur votre machine.</h2><p>Commandes pour Arch Linux, Windows et macOS, avec les dépendances GTK nécessaires.</p><div class="hero-actions"><a class="button button-primary" href="pages/download.html">Voir les commandes</a><a class="button button-secondary" href="https://github.com/imDuduOff/Launchy-GTK">Code source</a></div></div></section>
+</main><footer class="footer container">
+  <a class="brand" href="index.html"><img src="assets/icons/brand/logo.svg" alt="" width="28" height="28">Launchy</a>
+  <span>© <span data-year></span> Launchy · Rust + GTK</span>
+  <div class="footer-links"><a href="https://github.com/imDuduOff/Launchy-GTK">GitHub</a><a href="pages/architecture.html">Documentation</a><a href="mailto:hello@launchy.vynora.fr">Contact</a></div>
+</footer>
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/components.js" defer></script>
+<script src="assets/js/parallax.js" defer></script>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

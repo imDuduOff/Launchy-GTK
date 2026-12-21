@@ -1,0 +1,10 @@
+{
+  "interval_ms": 1000,
+  "grace_period_ms": 3000,
+  "moderate_cpu_percent": 85.0,
+  "critical_cpu_percent": 98.0,
+  "moderate_memory_bytes": 4000000000,
+  "critical_memory_bytes": 8000000000,
+  "stop_on_moderate": false,
+  "stop_on_critical": true
+}

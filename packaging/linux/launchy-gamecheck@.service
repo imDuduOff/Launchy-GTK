@@ -1,0 +1,10 @@
+[Unit]
+Description=Launchy GameCheck for %i
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/launchy-gamecheck %i
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["games"],
+  "properties": {
+    "games": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "source", "status", "created_at", "updated_at"],
+        "properties": {
+          "id": {"type": "string", "format": "uuid"},
+          "title": {"type": "string"},
+          "executable": {"type": ["string", "null"]},
+          "source": {"enum": ["local", "remote"]},
+          "status": {"enum": ["installed", "ready", "running", "updating", "error"]},
+          "remote_id": {"type": ["string", "null"]},
+          "playtime_seconds": {"type": "integer", "minimum": 0}
+        }
+      }
+    }
+  }
+}

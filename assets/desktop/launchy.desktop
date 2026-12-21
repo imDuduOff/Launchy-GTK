@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Launchy
+Comment=Game library launcher
+Exec=launchy
+Icon=fr.launchy.Launchy
+Terminal=false
+Categories=Game;Utility;
+StartupNotify=true

@@ -1,0 +1,13 @@
+button {
+    border-radius: 9px;
+    padding: 7px 12px;
+}
+
+entry {
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.compact-title {
+    font-size: 26px;
+}
